@@ -1,0 +1,4 @@
+[X] asdfg
+[X] Create a Todo app
+[X] I am learning python
+[ ☑️ ] Marking checkbox selector
